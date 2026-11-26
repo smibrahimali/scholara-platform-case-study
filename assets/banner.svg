@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Scholara Admissions Platform">
+  <title>Scholara // Admissions Platform</title>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E4E4E7" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fade)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <line x1="48" y1="48" x2="48" y2="272" stroke="#E4E4E7" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="48" y1="272" x2="280" y2="272" stroke="#E4E4E7" stroke-opacity="0.18" stroke-width="1"/>
+  <line x1="1152" y1="48" x2="1152" y2="272" stroke="#E4E4E7" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="920" y1="48" x2="1152" y2="48" stroke="#E4E4E7" stroke-opacity="0.12" stroke-width="1"/>
+  <rect x="64" y="118" width="6" height="84" fill="#E4E4E7"/>
+  <text x="90" y="152" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="42" font-weight="700" letter-spacing="4">SCHOLARA // ADMISSIONS PLATFORM</text>
+  <text x="90" y="198" fill="#E4E4E7" fill-opacity="0.72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1.5">4-ROLE RBAC · GROQ SCHEDULING ASSISTANT · REALTIME CHAT &amp; WEBRTC · PRIVATE SIGNED STORAGE</text>
+  <circle cx="1088" cy="160" r="52" fill="none" stroke="#E4E4E7" stroke-opacity="0.14" stroke-width="1"/>
+  <circle cx="1088" cy="160" r="28" fill="none" stroke="#E4E4E7" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="1076" y="148" width="24" height="24" fill="none" stroke="#E4E4E7" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>
