@@ -76,32 +76,34 @@ flowchart LR
 
 ---
 
-## Interface Walkthrough *(Seeded Demo Data)*
+## Interface Walkthrough *(Mobile app · Seeded Demo Data)*
+
+<p align="center"><em>Scholara is designed as a mobile admissions experience. Screens below are fixed-width phone frames (not stretched).</em></p>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./screenshots/01-login-roles.png" alt="Demo login with role accounts" width="100%" />
+      <img src="./screenshots/01-login-roles.png" alt="Demo login with role accounts" width="280" />
       <p><em>Demo JWT login picker across four seeded roles.</em></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./screenshots/02-student-dossier.png" alt="Student dossier dashboard" width="100%" />
+      <img src="./screenshots/02-student-dossier.png" alt="Student dossier dashboard" width="280" />
       <p><em>Student dossier: attention items, deadlines, multi-uni progress.</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="./screenshots/03-consultant-desk.png" alt="Consultant work queue" width="100%" />
+      <img src="./screenshots/03-consultant-desk.png" alt="Consultant work queue" width="280" />
       <p><em>Consultant desk queue with peeks and AI escalations.</em></p>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="./screenshots/04-documents-review.png" alt="Document review workflow" width="100%" />
+      <img src="./screenshots/04-documents-review.png" alt="Document review workflow" width="280" />
       <p><em>Private docs with consultant approve or reject decisions.</em></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top" align="center">
-      <img src="./screenshots/05-realtime-collaboration.png" alt="Realtime messaging or live call" width="100%" />
+      <img src="./screenshots/05-realtime-collaboration.png" alt="Realtime messaging or live call" width="280" />
       <p><em>Authenticated private chat or STUN-backed live WebRTC call.</em></p>
     </td>
   </tr>
